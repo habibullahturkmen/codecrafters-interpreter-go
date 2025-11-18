@@ -1,10 +1,5 @@
 package main
 
-// Example output
-// <TOKEN_TYPE>    <LEXEME>    <LITERAL>
-// SLASH           /           null
-// STRING          "foo baz"   foo baz
-
 type token struct {
 	tokenType string
 	lexeme    string
